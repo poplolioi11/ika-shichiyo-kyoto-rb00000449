@@ -1,0 +1,6237 @@
+{
+  "title": "醫家七要及合綴《脈候編》（京都大學富士川文庫 RB00000449）",
+  "creator": "Chu, Chen-Yu",
+  "orcid": "https://orcid.org/0009-0003-9738-6914",
+  "doi": "10.5281/zenodo.24733947",
+  "version": "0.1.0",
+  "historical_author": "源義路編、源義門校；《脈候編》館目署和田東郭（璞）",
+  "historical_editor": null,
+  "publication_date": "2026-12-02",
+  "source": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000449",
+  "source_sha256": "6c82c561e6638afeb565d40fb321ad5676133e453f4a58a6036a87a97c736b24",
+  "coverage": {
+    "frames": 20,
+    "frames_per_volume": {
+      "1": 20
+    },
+    "status": "AI-assisted image review",
+    "restricted_columns": [
+      "p0008-R02",
+      "p0008-R03",
+      "p0017-R10",
+      "p0017-L12",
+      "p0018-R02",
+      "p0018-R07",
+      "p0018-L07",
+      "p0018-L10"
+    ]
+  },
+  "pages": [
+    {
+      "frame": 1,
+      "volume": 1,
+      "image_sha256": "df892abd84e0cf290e8734bae6f44d0499db62b5673bffd940ae827246cb1be9",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p1",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "cover",
+          "lines": [
+            {
+              "id": "F01",
+              "kind": "library-mark",
+              "text": "富士川本87",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "kana",
+                  "form": "イ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "深色封面，小簽貼近右上；封口及書角破損。外尺及色卡屬攝影物。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 2,
+      "volume": 1,
+      "image_sha256": "da5f187673c8eef5d99cdf37d20aef5a1fe92dfe6ddca3f90c9c55fc60f393fb",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p2",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "blank",
+          "lines": [],
+          "observations": [
+            "右側素襯，單純反面透墨不轉錄。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "stamp",
+              "text": "富士川游寄贈",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "stamp",
+              "text": "青山精堂藏書之記",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "右下篆印疊墨，「青山」下是否另字待考"
+                }
+              ]
+            },
+            {
+              "id": "L03",
+              "kind": "stamp",
+              "text": "蘭所□記",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": 2,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "版面中央小方朱印部分與署名相疊，印文暫不能定"
+                }
+              ]
+            },
+            {
+              "id": "L04",
+              "kind": "stamp",
+              "text": "京都帝國大學圖書之印",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "library-mark",
+              "text": "183491大正7.3.31",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "title",
+              "text": "醫家七要卷之一",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "credit",
+              "text": "仙臺醫官東嶽源子柔義路編輯",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "credit",
+              "text": "男節休子徳義門校",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「節休」字形有疑"
+                }
+              ]
+            },
+            {
+              "id": "L09",
+              "kind": "credit",
+              "text": "門人筆授",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「筆授」上有四條直線預留名位，無可辨姓名"
+                }
+              ]
+            },
+            {
+              "id": "L10",
+              "kind": "heading",
+              "text": "診候",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "small-note",
+                  "form": "望形問証聞聲切脈按腹視背",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "body",
+              "text": "大凡診候病人必當精細周悉極盡委曲務欲知其裏情察識",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "body",
+              "text": "證狀多方徵考毫匝無所遺忽是故古稱四診而今舉六候者",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L13",
+              "kind": "body",
+              "text": "只是反覆丁寧嚴致欽慎之意冀須臨視無惑治療不誤不一",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "書首與多枚館印疊墨，左側正文。赤印和大正七年三月三十一日入藏墨章獨立記，大正日期不作成書年。列六法的小字右排為望形、問証、聞聲；左排為切脈、按腹、視背。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 3,
+      "volume": 1,
+      "image_sha256": "989eed097517bcb4b509f7ed3397ec63adf087df6f03daf542f82ea691bb7e50",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p3",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "body",
+              "text": "者苟且以存人命至重之戒",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "heading",
+              "text": "望形",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "body",
+              "text": "古人專以望色為望而吾門則不然也凡臨病人須要先視形",
+              "marks": [
+                {
+                  "after": 8,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 15,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 19,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "body",
+              "text": "肉之肥瘦此為望之第一義而後候氣之強弱盛衰旺與不旺",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 11,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 24,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "body",
+              "text": "素問云必先度其形之肥瘦以調其氣之虚盛",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 18,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 18,
+                  "kind": "small-note",
+                  "form": "三部九候",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "body",
+              "text": "又曰凡治病察其形氣色沢脈之盛衰病之新故乃治之無",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 15,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 22,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "body",
+              "text": "後其時形氣相得謂之可治色沢以浮謂之易已形氣相失",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 11,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 19,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "body",
+              "text": "謂之難治色夭不沢謂之難已是也",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "small-note",
+                  "form": "玉機眞蔵論",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "body",
+              "text": "普望色之潤沢枯索赤白青黄紫黒髪之多少眉鬢髭鬚之生",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 18,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "body",
+              "text": "之生脱眼中之爽慧矇眊唇之色沢舌之乾濕紅白胎之黄白",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 20,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "body",
+              "text": "黒灰皮之柔強骨之細大或鼻痔息肉或浮腫目下臥蠶起狀",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 15,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 20,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 24,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "body",
+              "text": "或咽腫口噤或口眼喎斜或痄腮頸腫或結核瘰癧或頭上諸",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "source-stop",
+                  "form": "朱斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "red"
+                },
+                {
+                  "after": 10,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 15,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 20,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "右面續卷首，見〈望形〉；較小篇名所屬按小字所在原欄附後。印章倒透勿重錄。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "body",
+              "text": "患或全軀長短或癰癤疽痔或瘡痕新舊之色或手足之肥瘦",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "source-stop",
+                  "form": "朱斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "red"
+                },
+                {
+                  "after": 6,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 11,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 18,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 24,
+                  "kind": "source-stop",
+                  "form": "朱斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "red"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "body",
+              "text": "色沢腫脹瘡瘍或靜躁起臥伸欠跪屈或憂悶現于面或怒愠",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 15,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 21,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "body",
+              "text": "色于目或歡喜悲哀笑啼驚怖或綿絹襤褸知平生之貧富綿",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "body",
+              "text": "肌木棉想尋常之苦樂此皆莫非望之事豈止一色而已乎望",
+              "marks": [
+                {
+                  "after": 9,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 16,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "body",
+              "text": "之義廣矣哉",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "body",
+              "text": "又視吐血咳血之色之或黒或紅或凝或離又有痢疾之腸垢",
+              "marks": [
+                {
+                  "after": 17,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "body",
+              "text": "膿血赤白黒褐糞穢雜物又痘瘡有看法詳于痘瘡條其餘諸",
+              "marks": [
+                {
+                  "after": 10,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 21,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "body",
+              "text": "患之可以目視者不可盡舉又皆望中之義也",
+              "marks": [
+                {
+                  "after": 18,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "heading",
+              "text": "問証",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "body",
+              "text": "次宜先問証狀亦當委曲詳盡備及遠末譬如傷風寒首問頭",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 21,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "body",
+              "text": "痛噴嚏清涕鼻塞咽痛惡寒発熱惡風惡熱項強腰背痛咽乾",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "body",
+              "text": "口渇能食不能食次問小便赤熱乾䐜口苦不食潮熱耳聾大",
+              "marks": [
+                {
+                  "after": 7,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "kind": "source-stop",
+                  "form": "朱斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "red"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「䐜」之形疑「嘔」相關，留待覆"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "左面自〈望形〉接〈問証〉；可辨朱、墨斜點分列。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 4,
+      "volume": 1,
+      "image_sha256": "30ee38c6c6f9cc9cecde6858c374fec15d0acb87b53fb7920ff4b2502a5681e3",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p4",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "body",
+              "text": "便結痞胸中痞結不得臥遂乃旁問衄血下血腹痛癥疝下利",
+              "marks": [
+                {
+                  "after": 10,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "body",
+              "text": "膿血手足倦怠痛痒癖搔喘息短氣腹滿脹閉心下痞硬胸脇",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "body",
+              "text": "支痛眼昏泣涙種々枝葉而後査考有無應否深思熟慮則既",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "body",
+              "text": "生胸中之成案諸証準此",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "body",
+              "text": "凡診諸病須首問食之多少能否次問溺之通閉屎之硬軟",
+              "marks": [
+                {
+                  "after": 13,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 23,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "body",
+              "text": "為最要之先務又問心之喜怒哀樂思慮憂患氣之聚散鬱暢",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 24,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "body",
+              "text": "或嗜好忌惡又當問昔年所曾病或嬰兒閒所患或宿疾滯患",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 13,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 19,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 24,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "body",
+              "text": "発止遠近亦宜問尋探察毋所遺漏",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "heading",
+              "text": "聞聲",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "body",
+              "text": "古以為聞五音宮商角徴羽者非是也凡聞也者謂聽聞病人",
+              "marks": [
+                {
+                  "after": 15,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "body",
+              "text": "之聲之大小高低清濁徐疾爽亮晰嗄喜怒悲笑辨利蹇澀又聽",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "body",
+              "text": "呼吸氣息鼻音喘鳴鼾欠呻呻吟嚏欬嗽嘻噦乾嘔痰聲腹鳴",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "向右起讀；只收正面書墨。原寫斜點及欄末小字按墨色與位置著錄。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "body",
+              "text": "動高此為弱為病人之腹在病中若有此類項為難治是其大",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "body",
+              "text": "略也其餘有縷微意味但可以口傳不可以書亦非敢秘也",
+              "marks": [
+                {
+                  "after": 14,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 18,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 23,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "body",
+              "text": "凡小兒自四五歳至十三四筋肉猶未強壯故腹皮多薄虚里",
+              "marks": [
+                {
+                  "after": 7,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 11,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 17,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "body",
+              "text": "胸脈多動此亦所可預知也",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 11,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "body",
+              "text": "凡腹裏之藏及在病上下左右及中大小長短圓扁硬軟手一按",
+              "marks": [
+                {
+                  "after": 8,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 18,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 22,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "body",
+              "text": "者可直的識邪熱肌熱可辨別腫脹可搜知潤沢枯索蒲堆低",
+              "marks": [
+                {
+                  "after": 9,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "body",
+              "text": "減肥瘦強弛可皆候察虚里可候動氣上下左右及中扼掌卽",
+              "marks": [
+                {
+                  "after": 21,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "body",
+              "text": "覺妊胎血塊可試胸骨之瘦可循而知此按腹之所以不可不",
+              "marks": [
+                {
+                  "after": 15,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "body",
+              "text": "必為而有大益于治事也",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "body",
+              "text": "凡腹甚堅硬者難治甚軟鬆者亦難愈",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "body",
+              "text": "按腹法凡按腹專尚在手右亦非不可唯使左為佳先將左手",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "body",
+              "text": "掌上脅鳩尾突肉當右肋端掌後側肉當左肋端指根肉當中",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "上欄能接 p0007R 欄末『虚里｜動高』，顯示館圖序遭遇局部文脈跳接。保留實際影幅位置。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 5,
+      "volume": 1,
+      "image_sha256": "e6e02f00aca777426d436cc93175a5f457269e13f60618de063ddc59d0df5841",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p5",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "body",
+              "text": "脘始輕々按過漸々重押三四遍推左旋右挽按動無休不宜",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "body",
+              "text": "少移良久掌中與腹皮相合華其間以似製非製温潤似汗非",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "body",
+              "text": "夜如是則掌下腹裏滯結之氣氣融和解散莫不醒困雲見日",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「醒困」草寫待考"
+                }
+              ]
+            },
+            {
+              "id": "R04",
+              "kind": "body",
+              "text": "也唯以久按辦事字時討為妙若夫若手温和掌可謂賢者之",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「事字時討」疑隸體，在原欄標記"
+                }
+              ]
+            },
+            {
+              "id": "R05",
+              "kind": "body",
+              "text": "富貴矣而此固係于天資非可強求何必之乎",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "body",
+              "text": "靈樞云緩節柔筋而心和調者可使導引行氣瓜若手毒為",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「瓜」之筆形未定"
+                }
+              ]
+            },
+            {
+              "id": "R07",
+              "kind": "body",
+              "text": "屢傷者可使按積抑痹",
+              "marks": [
+                {
+                  "after": 9,
+                  "kind": "small-note",
+                  "form": "官能篇○若手温和掌見玉板篇",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "body",
+              "text": "近時有推掌法而按腹之法此乃古人導引按摩之遺",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "small-note",
+                  "form": "見擬疾集",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "body",
+              "text": "意但導引按摩雖非治篤疾之術亦足以為療病之末助古稱",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "body",
+              "text": "熊經鳥伸邯鄲五禽之戲其後稱坐功是也此皆自行之術",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "body",
+              "text": "耳今之導引家固是無學之瞽賤聞有若手温和掌者幸頼奇",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "body",
+              "text": "者苟賴獲得効元非術之善者故欲使使行導引按摩者可試",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "右面續 p0004L 句末『當中｜脘』。按腹段後引導引與按摩。頁頂有細小蟲損。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "body",
+              "text": "譫語鄭聲狂言妄語其餘韶響可入耳者皆爾又鼻嗅病人之",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "body",
+              "text": "臭亦聞中之一候也有熱臭膿臭糞臭溺臭瘡臭腐臭腋臭體",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "body",
+              "text": "氣門臭帶下臭屎尿自利臭又嗅口氣可知胃熱結毒察口舌",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "body",
+              "text": "咽喉瘡爛又痘瘡有一種臭苟糞有輕重臭又有死臭何止聞",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "body",
+              "text": "五音哉",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "heading",
+              "text": "切脈",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "body",
+              "text": "凡持脈密排三指候寸關尺知覺浮沉遲數大小滑澀等脈形",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "body",
+              "text": "以察病之内外輕重元氣之盛虚而又併考胃氣之強弱望問",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "body",
+              "text": "按視之衆診參悟斟量而后可治不可治與生死之分",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "body",
+              "text": "素問云診法常以平旦不必拘執唯臨疾然診則雖日晝晨夜",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "body",
+              "text": "足以知有過之脈況於急卒之疾乎奚期乎旦之為",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "body",
+              "text": "凡論脈者甚詳則失之鑿甚略則失之陋自古醫人之為病論",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "左面承 p0004R 聞聲，欄中另開〈切脈〉。較淡的反向透墨未混入。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 6,
+      "volume": 1,
+      "image_sha256": "301b259afd94b80d6b1bf5faca7ef7eb794ad57c9a97555872fe54b026925783",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p6",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "body",
+              "text": "医按也其言脈大過細微及可大疑故吾門常謂脈得大較為",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "body",
+              "text": "佳與其失于詳寧失于略古今二千年来医人之多医書之夥",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "body",
+              "text": "不言脈者独明戴思恭而已矣其証治要訣一書全篇無脈字",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "body",
+              "text": "初大怪之未得意旨後沈思熟想之乃知彼非不知脈者但其",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "body",
+              "text": "方寸有疑于脈以謂寧專據証狀為治而足焉不可以有疑者",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "body",
+              "text": "筆之于書也宜乎戴也医然亦可謂失于脈矣今陳脈大略以",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "body",
+              "text": "示根槩其餘可思而得之也",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "gloss",
+              "text": "緩不數不遲中和平穏即平人無病之常脈故諸脈得之則",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "body",
+              "text": "雖有若痛萬狀猶可以保不死",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "gloss",
+              "text": "浮沉之反輕浮指直得",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "gloss",
+              "text": "沉浮之反重按指纔得",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "gloss",
+              "text": "遲數之反緩々徃来",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "右面仍屬〈切脈〉，篇下開始列脈名；同一物理直欄內上術語、下釋文須符合排列定位。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "gloss",
+              "text": "數遲之反疾速進来",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "kind": "small-note",
+                  "form": "諸脈中之惡候",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "gloss",
+              "text": "大小之反形狀展堆",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "gloss",
+              "text": "小大之反形狀縮收",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "gloss",
+              "text": "滑澀之反指下去來前却流利回轉如珠應指",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "gloss",
+              "text": "澀滑之反指下去来難滯如輕刀刮竹",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "gloss",
+              "text": "弦狀如張弓弦按之不移如按琴瑟弦上",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "gloss",
+              "text": "伏重按至骨隱然深尋指下裁似動蓋沉之極也",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "gloss",
+              "text": "緊左右彈指狀如轉索无常",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "gloss",
+              "text": "芤浮之中空者猶蔥葉外圓内空按之旁有央空",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "gloss",
+              "text": "洪浮大之泛溢者",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "gloss",
+              "text": "微小之益收縮者",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "gloss",
+              "text": "結緩脈中時一止復来",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "左面近中央續列脈名。每個名目與釋語共享物理欄，但編按同一欄的上下層。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 7,
+      "volume": 1,
+      "image_sha256": "3981aae7d4afdf89f98434799fef9c22c768a20c02ba9b1d06918c375b4d99da",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p7",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "gloss",
+              "text": "促數脈中時一止復来",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "gloss",
+              "text": "細狀如絲",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "gloss",
+              "text": "動滑之大而有驚者如豆大厥々動搖是",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "gloss",
+              "text": "弱諸脈之无力者即虚也",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "tier-break",
+                  "form": "同欄上標名下釋文",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "body",
+              "text": "其他不可言狀設使詳悉言狀究竟不可於紙上會得如字",
+              "marks": [
+                {
+                  "after": 23,
+                  "kind": "small-note",
+                  "form": "短長甚大",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "body",
+              "text": "事是也",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "small-note",
+                  "form": "如按之腹濡浮散長短靜實；旁列小字部分與透墨疊",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "heading",
+              "text": "按腹",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "body",
+              "text": "吾門以按腹為六診之要務何則大槩按診腹部可以辨人之",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 11,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 19,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "body",
+              "text": "弱強也凡按之腹皮厚腹部廣大柔而有力上低下豐臍凹入",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 9,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 13,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 17,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 21,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "body",
+              "text": "任脈低兩旁高无塊物无動氣此為无病之人為強壯病人亦",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 18,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "body",
+              "text": "有此數項為易治凡按之腹皮薄腹部隘狹无力或堅硬上高",
+              "marks": [
+                {
+                  "after": 7,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 13,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 17,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 19,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 22,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "body",
+              "text": "脹下低鬆臍淺醫任脈高兩旁低發塊物有動氣筋攣急虚里",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 13,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 16,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "右面上段續脈名；下段有正式篇題〈按腹〉。小字幾處透墨無法逐字判定。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "body",
+              "text": "手掌而後便為之如是則雖无術可得効或按腹抑癖或屈伸",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "body",
+              "text": "手足十指或輕動者背腰股關節使氣散體和腹裏安穏此按",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "body",
+              "text": "摩所以有小益也",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "heading",
+              "text": "視背",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "body",
+              "text": "縱痛不可不必熟視背部何則大槩藏之在腹裏也輕者浮淺",
+              "marks": [
+                {
+                  "after": 10,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 20,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 24,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "body",
+              "text": "重者沈深其深重者沉于腹底凝于背裏故使背肉或陷或膨",
+              "marks": [
+                {
+                  "after": 16,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 24,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "body",
+              "text": "脊骨或右折或突岑高起或痛或脹此皆由藏之所倚推恍然",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 22,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "body",
+              "text": "也若視其如此則直照其處何是灸最好或候其上下左右取",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 11,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 16,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 23,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "body",
+              "text": "穴灸之若不知視之早治及其甚則或左或右偏倚斜歪背面",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 13,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "body",
+              "text": "不止脊骨突起屈折不可復伸終成佝僂其卒也成勞而斃",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 16,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 19,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "body",
+              "text": "矣兒童特多可不畏乎此吾門之所以視背為六診之一而每",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "source-stop",
+                  "form": "朱斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "red"
+                },
+                {
+                  "after": 5,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 9,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 22,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "body",
+              "text": "致察于斯也又肩膊之間肉之凝而脹起者直灸其上而佳且",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "source-stop",
+                  "form": "朱斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "red"
+                },
+                {
+                  "after": 17,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "承按腹，其後另開〈視背〉；同一書面有黑朱斜點。上端有反面紅章透痕。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 8,
+      "volume": 1,
+      "image_sha256": "17447014022acd153faed190c98d9cda70c5f740359d8c046ad1070014d54000",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p8",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "視背色知瘀血有無視灸痕色赤紫黑白者必有瘀血",
+              "marks": [
+                {
+                  "after": 8,
+                  "kind": "source-stop",
+                  "form": "朱斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "red"
+                },
+                {
+                  "after": 17,
+                  "kind": "source-stop",
+                  "form": "朱斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "red"
+                },
+                {
+                  "after": 21,
+                  "kind": "source-stop",
+                  "form": "朱斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "red"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "凡背肉之堆起低陷者不拘上下左右中側〔略錄〕可也脊",
+              "marks": [
+                {
+                  "after": 9,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 17,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 23,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 17,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "骨之屈折者亦不拘上下直在其處挾骨或骨上〔略錄〕尤好只",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 25,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 19,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "須早從事",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "凡肥瘦背最易見面瘦者一望而已知之間有面不瘦者非視",
+              "marks": [
+                {
+                  "after": 7,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 16,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 22,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "脊不可辨也又有上氣逆升者不唯面不瘦而色沢亦及旺好",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「脊」或「背」；「及」字形近「反」"
+                }
+              ]
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "如是者在背上可潤沢枯索其肉実骨隱肉脱骨露潤沢枯索",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "一視而不可掩故背不可不候也",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 13,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "本冊《醫家七要》正面末段，〈視背色〉至「故背不可不候也」。右端數見原淡朱短點；其左四道暗灰反向字為背透。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "heading",
+              "text": "脉候編東郭先生口授",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "葢脉ノ為動也氣血ノ運動スル所ニシテ其源臍中ニ起リ四末ニ盈溢",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "內表裏ノ邪浅深ノ機以テ窺ニ足ル是故古者ノ今ニ傳ル者傷寒",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "命素灵等モ亦皆脉ト証ト相須スンハアラス自厥初下晉王叔和至",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「命」或「金」，「厥」草字待查"
+                }
+              ]
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "テ三部九候ヲ分ツ雖然仲景之書素灵之籍三部寸關尺ノ言ナシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "以此觀之秦漢ノ間ニ至テ今ノ脉家之所言ノ如キ者ナキコト必矣而𪜈",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「秦」形近「春」"
+                }
+              ]
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "今三部ヲ分チテ雜病ヲ診スルニ亦相符契スル者アリ故ニ敢テ妄リニ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "此レヲ棄ルニ不忍ニ〻考フル処アルヲ示スシカレ𪜈又三部一寸九分ノ際ヲ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「妄」形疑；「〻」疑重文"
+                }
+              ]
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "以テ五藏六府ニ配スルノ此ニ非ルシ苟クモ今ニ取テ治術ニ益アラハ何ソ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "必シモ古今ヲエラハンヤ是吾三部ノ候ヲ棄サルユヘン也",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "脉寸部ヲ越テ外側ニ山テ動スルアリ今名ケテ偏又ト云",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "肩背ノタルクシテ",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "痛者ハ偏又ニ緊ク",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "ナル之アリ又緊",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "ナシテ脉ヲサレナレト",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "モ肩背大ニ以□",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 24,
+                  "kind": "small-note",
+                  "form": "此ノ脉ノアル処",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 24,
+                  "kind": "small-note",
+                  "form": "活動ノ変□ヲ",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "原頁前緣眉下五行細書，其尾墨漫；「山」亦近「出」"
+                }
+              ]
+            },
+            {
+              "id": "L12",
+              "kind": "kana-body",
+              "text": "右ニアルヲ右偏又ト名ケ左ニ在ルヲ左偏又ト云此脉",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "能言之□アラス只是胸脇ノ尓處ニ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "知ヨリ以下皆然リ",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "左兩細行在本欄上緣"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "同幅左是《脉候編》的明確卷端和『東郭先生口授』題記，跨到合綴第二篇。眉上五條細墨及原欄下夾字單獨錨定，不與主文混排。"
+          ]
+        }
+      ],
+      "limitations": [
+        "高風險處置的細節於原欄局部節略。"
+      ]
+    },
+    {
+      "frame": 9,
+      "volume": 1,
+      "image_sha256": "f6c610c3f8d591666c8659a59b3356e071d1bf563ae86e4188f6de8d937a02ac",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p9",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "アル者必項背強シ又亦ハ肩臂ヲ勞動スル人ト知ヘシ肩臂ヲ勞スル者ハ項背",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "モノト知ヘシ",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "不強クモ偏又ノ脉アルナリ左右其労ノ所ニ従テ偏又アルシ",
+              "marks": [
+                {
+                  "after": 26,
+                  "kind": "small-note",
+                  "form": "肩臂ノ甚キ者ハ偏又ノ各",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 26,
+                  "kind": "small-note",
+                  "form": "診ニテ甚ル者アリ",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「所」有疑；小註第二行首草書「診」待查"
+                }
+              ]
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "左手ノ寸部心ノ位ニトルト脚氣衝心ナルハ左寸必力サカルモノナリ甚シキ片",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "中段「トルト」有疑"
+                }
+              ]
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "ハ脉絶ヘナキモノナリ此ニ至テハ一二日ノ内ニ必死スルシ脚氣心ニ衝キフサカ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "ルト脉モロヘクナルモノナリ凡ソ心ニ関カル病此ノ左寸ニカカルナリ",
+              "marks": [
+                {
+                  "after": 31,
+                  "kind": "small-note",
+                  "form": "此ニ脉候々",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 31,
+                  "kind": "small-note",
+                  "form": "試ニ実ニ盲発",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「モロヘク」與末小字待查"
+                }
+              ]
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "耳也",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "兩字窄，近空白處，不確定欄位功能"
+                }
+              ]
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "寸口ヨリ少シ際ニ上リテ動スル脉アリコレヲ今名ケテ寸客ト云又尺部ヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "越テ動スルアリ今名ケテ尺客ト云是所謂尺外脉上者トアル是也",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "素問精微篇寸客ノ上竟上云尺客ヲ下竟下トアル是ナリ又脉候ノ部内",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "側ノニツヲ並ヘシ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "第二字群待查"
+                }
+              ]
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "吐血ノ止ムヤ又モツト来ルカヲ候フニハ左寸關右ノ脉ヨリ高フリ其ノ動ニ多",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「多」或「夕」"
+                }
+              ]
+            },
+            {
+              "id": "R12",
+              "kind": "kana-body",
+              "text": "ルモノナリ今此ヲ騷擾ト云若左右ノ脉培停ナルモノハ吐血モモハヤ止ムト",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「培」疑「倍」"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "右上眉旁小字另存。正文各欄的寸客／尺客是源文術語；未增加解釋。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "知ヘシ又下血モ左ノ三部偏次アルヲモノナリ左右培シテハ止ムモノト知ヘシナレ𪜈吐",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「培」與「偏次」兼留候選"
+                }
+              ]
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "血ノ如ク騷擾アルニアラス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "浮緊ノ脉ハ手ヲ輕クシテ見ヘシ數滑ノ類ハ指ノ中ニヲキテ診スヘシ沈ハ重ク切",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "スルナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "凡傷寒太陽発汗剤ノエリ処ニハ動悸多キモノシ少陽陽明ニ至リテハ左",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「エリ処」疑「アリ処」"
+                }
+              ]
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "程ニナキモノナリタトヘ有之𪜈少陽陽明ハバアクト不浮散メシツカリトメ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "処ヲ定メテアルモノナリ太陽ノ如ク脉一面ニ浮散スル者ハアラサルナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "虐疾ナトモ最モ初ハ動氣浮散シテ経久時ハシカラス",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "裏へシ",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「虐」底本近，疑「瘧」；「裏へシ」兩小字草形"
+                }
+              ]
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "漫遊雜記ニ傷寒二三日巨里如奔馬者將大患ト云テアリ今每々試",
+              "marks": [
+                {
+                  "after": 12,
+                  "kind": "emphasis",
+                  "form": "字下墨抹",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「將」或「為」"
+                }
+              ]
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "ルニ虚里ハ大ニ高フルモノハ劇証ナリ多ク陰証ニ入モノアリ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「大」上首字待查"
+                }
+              ]
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "平人ツ子ニ巨里高フルモノハ傷寒ヲ病シ后ハ多ク勞証ノ如ク形ヲナ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「ツ子」近「ツネ」"
+                }
+              ]
+            },
+            {
+              "id": "L12",
+              "kind": "kana-body",
+              "text": "ス者也",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "左近右端有低對比透墨，主文黑筆可與其分列。局部眉旁『裏へシ』和『巨里』下墨改各註原位置。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 10,
+      "volume": 1,
+      "image_sha256": "b5234705c999b225386391ccbfdf676ef03ab78e6acf30d6c487cdc0fa60e090",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p10",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "凡酒ニ醉シ脉ハ數大ナルモノナリ治后ノ脉ハ緩大ナルモノナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "凡外邪ノ脉浮ニ緊數ナルモノシ而レ𪜈又外邪ニシテ緊數ニ僅ニ浮",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "凡脉緊脉ハ",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "ヨク〳〵セシ",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「ヨク」小字候選"
+                }
+              ]
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "ヲ帯フルモノアリ是ハ見ヘニクキモノナリヤハリ外邪トシルヘシ此ヘモ発表",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "剤ヲ用フレハ少シ脉浮ナルモノシ重キ証ハ是テ浮緊トナリ輕キ証ハ発",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "汗スレハ即チ緊去リテ浮緩ナトナルモノナリ是ハ觧スルモノナリ後ハ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "フトキ良アルモノナリ又弦ト緊トノ別ハ弦ハフトク緊ハホソシ緊ハ古ヨリ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「良」或「気」"
+                }
+              ]
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "ツヨキコトニ見テアレ𪜈非シ細キヨリ手上ナルヲルヘシ弦數ハ緊ニ属スルナリ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "中段「ル」は破墨"
+                }
+              ]
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "滑大ハ弦ニ属スルシ緊ハ陰陽𪜈ニアルモノナリ數モ陽陰𪜈ニアルモノナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "后世數ヲ陽ニカタツケテ云ハ非シ凡太陽証ニシテ緊ナル者ハ必惡寒アル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "シ緊去ル時惡寒モヤムモノシ緊ニアラスシテ惡寒在モノハ何ソワケア",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "ルニシ小建中ノ類太陽表証ニシテ惡寒アリテモ緊ニアラサルシ瘡腫",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "kana-body",
+              "text": "疔瘡ノ類モ初発ニハ緊ヲアラハスモノシ是ヘハ浮萍加大黃或ハ葛根加",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "凡瘡腫物生テ",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "ソノ身ハツ子ナラス",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "緊數ナラサルモノシ",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "末欄左右細書另標；眉三讀不穩"
+                }
+              ]
+            },
+            {
+              "id": "R13",
+              "kind": "kana-body",
+              "text": "",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "瘡腫ナレハ脉マデ緊起モノアリ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "初発ハ傷寒之類不分アリ瘡腫初発ハ太陽ヲ候シレト脉に緊ナルモノアリ小児ニ至テ緊ナルモノハ大熱症",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "右面枝葉細讀，書脊上蟲損影響上方數行小字，可信字形單獨錨定，未辨留疑。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "大黃ヲ用ヒレハ脉フトシナリテ浮緩トナルモノナリ又偶汗出觧センコト",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "スノモ浮緩ニナラスメヤハリ浮緊ニシテ愈ルナリ金匱ニモ腸癰大黃牡丹",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "首「スノ」有疑"
+                }
+              ]
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "湯ノ条ニ多脉遲緊者膿未成也トアルモ初発ヲ云フ者シ而レ𪜈腸癰",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「多」疑「夕」"
+                }
+              ]
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "ナレハ浮緊ノ処ニテモ下スシ是汗ニ表ニ入ルモ裏ニ下スニ入ルモ同義ナリ又",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "緩ト緊トハ甚相近シシカレ𪜈ソノ別アリ緊ハハリツキアル脉ナリ弦ハ形ヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "以テ云フ傷寒論ニ三陽ヲ浮ト云フシカレ𪜈太陽ノ如キ浮ニアラス陰ニ対スレハ少",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "陽モ陽明モ浮シ故ニ三陽共ニ浮ト云凡ソ緊ハ外邪ニスヘテアルモノナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "又諸痛ハ緊ナル者ナリ刺痛腹痛凡テ緊ヲアラハスシ積氣諸腫物",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "ノ痛心痛ノ類或淫毒骨痛ノ初発スヘテ緊ナルモノナリ諸痛ハ凡テ緊",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「淫」疑「疝」"
+                }
+              ]
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "ヲアラハスト云𪜈其内淫毒痛ハ初発ノミ緊シ経久トハ痛ミアリテモ緊",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "同形疑"
+                }
+              ]
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "ナクシテ多ク沈ノ類ヲアラハスモノシ又瘡瘢初発瘀血モシ緊ヲアラハス",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「瘢」「瘀血」疑"
+                }
+              ]
+            },
+            {
+              "id": "L12",
+              "kind": "kana-body",
+              "text": "者シ発汗剤ノ用レハ脉モツネトナムモノシ又痛風ノ初発モ緊ナ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "瘡状ハ葛根加鳥豆湯",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "テ発汗スレハ緊脉ヽ",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "ハレモノシ",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "眉墨三行，藥字「鳥豆」形不定"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "左末欄的眉小注和正文異墨，依版位分開；話題為病類與脉狀，僅保留歷史書寫。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 11,
+      "volume": 1,
+      "image_sha256": "3c71649d7c5cf98b280f7e3e4ea8984e2d3b26efcc83225cfb5285760c2997e4",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p11",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "ナル者シ経日則浮虚而濇ノ類アルモノシ又冬日傷寒ノ形ヲナス者",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「濇」「類」字近"
+                }
+              ]
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "后世中寒ト云此証全テ緊ナルモノシ又其又可亦意瘀飲ニ云不浮不沈",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「意瘀」有疑"
+                }
+              ]
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "ノ脉アルヲシ所謂溫疫ノ類初発ニアルモノナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "便毒朴肺ノ類ノ脉ハ尺部ハラクシテ形ノ大小方圓ハ不定又指ニ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "便毒最初発セントカ",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "向内ニ在テ発セントスル",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "時ニハバラク脉尺者ナリ",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "兩個「朴肺」字及眉小注末，草寫待查"
+                }
+              ]
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "應スルモ破絮一両サレ𪜈皆ハラクシテアルモノシソノ脉内側ニアルモノ多",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「一両」待查"
+                }
+              ]
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "シ共表ヘ発出ヲスルニ至テハ外側ニモ及ヒ脉ハ一ハイニ及フモノシ而レ𪜈発出",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "表上有華之字",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「華」候選「毒」；疑異墨批"
+                }
+              ]
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "セスレテモ内外側𪜈ニアルモノモアルナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "瘡ハ凡テ左尺ノ外側緊ニシテチリ〳〵シテホソキモノナリ甚シキハ関",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "此腫者左ノ",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "外側当キモノハ右",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "内シクニ在リ変",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「此腫」二字罅損，眉批末行與下欄聯"
+                }
+              ]
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "ニモ及フ支結ナトアル者ハ関部ニ及フナリ胸脇痛ハ寸部ニモ及フ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "少シ若胸脇部ノ類ナリ又モ緊寸ニ止ラハ胸脇中不利ナル手",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "ニ至テハ動キ外側ニ尺モモシ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "又胸脇中ニ浮數ニテ動氣ヲ見胸脇ノ処ニ多ク此候アリ",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "此處細書挾於正文兩欄，字有疑"
+                }
+              ]
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "上向ニ来メレカルモノシ彼左尺ノ外側緊ニシテチリ〳〵スルモノハ腰",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「メレカル」待查"
+                }
+              ]
+            },
+            {
+              "id": "R12",
+              "kind": "kana-body",
+              "text": "痛ヤ陰嚢ニ引痛等ノ候ナクシテモ烏頭湯支ノ類ヲ与メ効アル者",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「湯支」有疑，只存方名及病史描述"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "右面書頭有三組細墨考記，須避裂痕和對側透墨。其中旁註不合入正文，正文斷襞留疑。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "也大氏瘡ハ多ク沈緊ナルモノナリ左右レ𪜈緊ニシテ妨シ易キモノナレ𪜈浮",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "首字群「大氏」疑「大抵」"
+                }
+              ]
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "沈ニテ分ツヘシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "右関ノ脉内側ニヨチレタルモノハ思慮スギタル人トシルヘシ心ツカイヲシタル人",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "ハ強クシテアルモノシ此ニ方ヲ處スレハ左リノ胸脇カリ硬滿ナトアルハ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「カリ」待查"
+                }
+              ]
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "柴胡ノ方ヲ處シ心下痞硬ナトアルハ悸心類シ右ノ脇ニセリテルハ甘麥",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「悸心」先字待查"
+                }
+              ]
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "大棗ノ所之也右之内柴胡ノエリ処尤多シ悸心類ノエリ処モ多クアルモノナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "而レ𪜈柴胡ノエリ処多クアルニハシカス彼関ノ内側ニヨチレテアルモノ脉輕",
+              "marks": [
+                {
+                  "after": 32,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "ホソクテ盈満ト云ヲモキハ名ケテ盈満アルモノ彼ノ所謂ニ本竹ノ支梧",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「盈」下及「梧」有疑"
+                }
+              ]
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "モ心下ヘ両方ヨリ促リ聚リテアルモノシ此ニテ柴胡ヲ投スレハ又両方",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "ヘヒラキソレヨリシテニルニルモノナリ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「ニルニル」書寫候選"
+                }
+              ]
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "瘡ニテ上ニ衛ルモノハ緊モ上ニノホルモノナリ又瘡ハ凡テ緊ナレ𪜈瘡痛ノモ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「衛」疑「衝」"
+                }
+              ]
+            },
+            {
+              "id": "L12",
+              "kind": "kana-body",
+              "text": "ノハ緊甚シキモノ也",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "此面續論緊脉諸證，十二行原欄。近外側多明晰，脊部隱見的灰綠字均為透墨。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 12,
+      "volume": 1,
+      "image_sha256": "be32d542b331e9ca72e1a6e9d7ab66d45ea73a5d1b0f14e9f18c348b79d2cd28",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p12",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "右關ノ内側ニ見緊者腹痛也或中寒之痛或停食ノ痛也此脉ニテ死",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "痛者ハ腹中拘急ト知ヘシ中寒ノ痛ハ主之人参湯腹中拘急ハ小建湯ナ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "リ停食ノ痛ハ承気ナリ其内宿食ノ痛ハ脉緊數ヲ始メニ不見シテ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "又テヲソクトウクトアルモノナリ師逕シソコヲ下スト脉數緊ニナリテ凡モ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「又テ」「逕」字待查"
+                }
+              ]
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "ノシ是ハ停滞ノ甚シキ故トニ云輕キ宿食ハ始ヨリ緊數ナルモノシ此若",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「トニ云」「此若」暫讀"
+                }
+              ]
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "脉左右ニハ不拘ナリ",
+              "marks": [
+                {
+                  "after": 9,
+                  "kind": "small-note",
+                  "form": "緊右ニ見ル者主之多キヤ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 9,
+                  "kind": "small-note",
+                  "form": "建中ノ方ヲ処多シ",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "細墨竪註兩小列"
+                }
+              ]
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "凡三部ノ脉位其人ノ長短ニヨリテ一定セス長人ハ三部ノ間ヲ疎ニスルヘシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "短人ハ其間ヲ促シテ候ナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "前云シハラクシト来ル脉ハスヘテ瘡毒内攻ノ候シ又内ニアリテ外ヘ発",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "センニトスル者ニモアルナリ寸部ヨリサクリテクルホトニシテ関ニテ止ル者ハ小",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「ホト」草寫疑"
+                }
+              ]
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "瘡ニテモ病シ乎或胸脇ニ腫物出来タルコトアルヘシ若右ノ脉又ニテ止ルモノハ便",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「右」近「左」"
+                }
+              ]
+            },
+            {
+              "id": "R12",
+              "kind": "kana-body",
+              "text": "毒或陰癥ノ患ヒシ人ナリ若左尺ニテ止ルモノハツキ持ヲ病シ人ナリ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「癥」「持」候選"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "三部脉位與病類的比較。正文保留和文片假名，右關一欄下方有小批，分別錨定。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "若此等ヨリシテ病ヲナス者ハ觧毒シヨシ或ハ芩黄ヲ多ク用ルナリ又尺",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "首字群「此等」原墨有擦"
+                }
+              ]
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "外ニテ止ル者ハ臟瘡ノ類病ヒト同フヲ異メシカラハソレニヨリテ療治シテ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「同フヲ」待查"
+                }
+              ]
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "忌芩云虛労ト云者ニテモ右ノ毒ナトノ候アル時ハ毒ヲ治シテ今効ヲウル",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「忌芩」字待查"
+                }
+              ]
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "ナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "姙娠ノ脉ハ偏次ナク乱レテ數ナルモノナリ腹ノ動モ乱レタルモノナリ常ノ積",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "気ナトノ如ク脇下ヤ心下ナトニテ処ヲ定メテトク〳〵来ル動トハ異ナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "腹一面ニ動アリテバアクト浮散スル者ナリシカレ𪜈皆ソノ動臍下ヨリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "クルモノナリ是姙娠ノ動ノ候シ姙娠ノ脉一体滑ナルモノナリシカレ𪜈",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "二三ヶ月迄ノ中ハ數ニテシニテ滑ニ至ラヌモノナリ四五ヶ月ヨヘテハ必滑ナル",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「シニテ」重寫形候選"
+                }
+              ]
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "モノナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "凡虚弱ノ人生冷物ヲ食スル時ハ必右寸関ニ緊ヲアラハスモノナリ水ヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "kana-body",
+              "text": "飲或水素麵ナトノ類ヲ食スル時ナト多ク此脉アルモノナリ黄麩シ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "欄尾「黄麩」形疑"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "左頁眉灰字是透墨，低對比小字不直接採。中段以和文記妊娠相關歷史脉狀與月份，保持原臨床觀察。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 13,
+      "volume": 1,
+      "image_sha256": "1a3a23f3068a162e2c7a300ab5fbec1d41e5ffc0fb77b6b8b67c509d74cf7400",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p13",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "タルモノニテモヒヤシタルモノハ爾リ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「爾」疑「然」"
+                }
+              ]
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "蛔虫ノ脉ニ岐アリチリ〳〵シテホソキアリ又其次ニテ洪大ナルモノアリチリ〳〵",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「蛔」形近「蛇」，「岐」亦有疑"
+                }
+              ]
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "シテホソキハ鷓胡茱湯洪大ノ者ハ甘艸粉蜜湯ノ塲ニアリ甘艸粉蜜ノ塲",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "方首「鷓」候選暫存"
+                }
+              ]
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "ハ陰証ニハチリ〳〵シテ細カニルヘシ鷓胡茱ハ陽証ニハ洪大ナルヘキニ皆其次ニツ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "同見「鷓胡茱」，一字有疑"
+                }
+              ]
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "ルモノシソノ内鷓胡茱ハチリ〳〵ホソキニモ洪大ニモ用ルシシカレ𪜈チリ〳〵",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "タル処ニハ尤有効ヤウニオモフ洪大ノ処ニ用テハ虫下リ難キヤウニオモフ又虫部",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「尤」所見形近「左」"
+                }
+              ]
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "ニアルモノハ椒梅ノ類ヲ用ルシ鷓胡ヲ其処ニ用テハ虫下セモノナリ下部ニ凡其",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「凡」疑「居」"
+                }
+              ]
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "ハ必下ルモノナリ凡痢疾久キヲ経テ不愈者ノ脉ハ數ヲ忌ムナリスヘテ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "終久細數ヲ見ル者",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "死先シ此時ハニ",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "身痩スルモノシ",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "小字起首「終」及第二欄下待查"
+                }
+              ]
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "痢疾ノ生死ハ脇候ニアラスシテ脉ニアリ証ハ重クシテモ脉ヨケレハ吉ナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "初発ニ細數ヲアラハスモノハ不如此経久細數ヲ見ルモノハ惡候ナリ多ク",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "死ス又痢疾ノ生死ヲ決スルニ観骨冷ル者ハ不得一時メ死スルナリ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "寒瘡ノ年来リ忌ム𪜈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "衆病ニハ実ヲ手足脉皮ニ至テモ",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "アラシハ皆吉ナリシカレ𪜈細數ヲ忌ナリ",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「観」疑「顴」；眉小字「脉皮」有疑"
+                }
+              ]
+            },
+            {
+              "id": "R12",
+              "kind": "kana-body",
+              "text": "傷寒ノ所ニ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "是ハ平常ナト同様ニテ大ニ凶ナリ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "痢疾ノ変証ヲ白頭翁ヲ用ルニ身牲遁□",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "靠書脊欄一帶有磨淡，末小字留□"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "上眉有兩組錯列的細墨資料，鄰針孔及蟲損，分欄標而未據語意強補。病候、方名和診候比較都保留。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "下利脉実者死トアリ殊ニ産后ノ下利脉実者百名ヒアレハ百名ヒ死スル",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「名ヒ」兩讀均有疑"
+                }
+              ]
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "モノナリ産后ハ尤初ノ下利ニテモ実スルハ必死ナリ平常ノ下利",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "ニハ最初ニ実ヲ見ルモノ無害ナリ姙娠中ニテハ下利スル時脉実ナレハ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "ヨキモノナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "産后三日ノ間脉至テ數急ナルモノハ何カ大変起ルモノシ早ク",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "觧去ヘシ凡産后ノ脉ハ沈微ハツ子ナリ血暈ノ時ハ浮數ヲヨシトス",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「ツ子」近「ツネ」"
+                }
+              ]
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "沈微ハ凶シ此ニテハ附子ヲ用ユベカラヌナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "凡水飲ノ脉ハ滑乎緊ナリソノ病久シキヲフルトキハ緊ナリ新タナル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "時ハ滑ナリ十棗湯ナトノ塲ハ緊ナリ滑ノ処ハ茯苓飲茯苓沢冩湯",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「冩」形有疑"
+                }
+              ]
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "或発表剤大青龍等ナリソノ劇者ハ控喘丹滾痰丸ナトニテスムナリ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "方名「控喘」候選，未讀製法"
+                }
+              ]
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "凡死生ヲ決スルノ要臍中ニ動アル者ハ手足冷危篤ニ至リ脉絶スル𪜈別",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "臍",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "大青龍ヲ水飲ニ用ルニハ小青龍加石膏ノ渡逆満息ノ証デ脉三反ツヨク",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "脉大強ノ外ヘ痛ス遂沈微ノ者ヘハ不為ナリ",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「渡逆」「満息」小字待查；臍字有淡朱旁點"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "左頁候脈篇記下利、產後、妊娠與水飲。左近書口上書『臍』，正文同字附近另有淡朱色標；兩行夾小字按位置保留。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 14,
+      "volume": 1,
+      "image_sha256": "f5efac89da6e8431378e058784861a34e82f327cc866f3537c0ec38d4bb3d6a8",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p14",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "決スコトアリ治ヲ施シテミルヘシ凡テ動氣臍中ニナリシテ臍ヨリ上ニノルニア",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「ナリ」原草可疑"
+                }
+              ]
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "ルモノハ必死ナリ況ヤ臍中臍上ナキ者ヲヤシカレ𪜈亦痺病ニハ臍中ニ動アリナ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「痺」候選"
+                }
+              ]
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "カラ死スルモノアリ暴卒ノ病ハ必臍中ニ動ナケレハ死スルナリ是此一",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "候諸病ノ機ヲ知ルノ一準則ナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "卒中風浮大ノ脉ヲ忌ムナリ沈微ヲナスモノハ治ヲ施シテ見ルヘシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "帯下ノ脉ハ緊ヲ常トスソノ内沈遅數ノ類ヲ兼ルアリシカレ𪜈沈緊遅",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "緊類多シ十人ニ九人ハ爾リ浮緊ハトシトナキモノナリ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「トシト」候選"
+                }
+              ]
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "氣左甚嵩ナル時ハ脉沈濇ヲアラハスモノナリ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「嵩」候選"
+                }
+              ]
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "湿毒瘡疾ニナリテハ沈細或ハ小ノ脉ニナルモノナリ誤テ陰証トキキテ附",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "子ノ類ヲ不可用シ此ニ至テハ瘡疾外ニ不見ヘテ妨ル故得テ誤ルコトア",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "ルモノナリ治方五苓散輕粉丸或山梔末ナト有効右類ノ方最初ノ者ニハア",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「苓散」「梔」草寫待查"
+                }
+              ]
+            },
+            {
+              "id": "R12",
+              "kind": "kana-body",
+              "text": "レヽ用テモ効ナキ者ナリ外ニハ腫物ノ毒未発内ニ不ヤシ膏薬ヲ傳テモ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「レヽ」及「ヤ」讀待查"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "右面前三欄有殘紙與穩定墨字，正文跨幅。劇毒製劑語境保留批評與方名，未引入實作。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "不愈之ノト同ヒ久トキ湿毒ニ沈細ヲ見スモノハ吉候ナリ世医此ヲノ処",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「之ノ」及「ヲノ」候選"
+                }
+              ]
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "ニ十全大補湯或建中加附湯ノ類ヲ用ユ大ニ非ナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "凡テ久病ニ浮ヲアラハスモノハ逆ナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "凡脉ハ大抵尺部手ヨハキモノナリキレニ便毒下疳ノ類ヲ発セントスル者或小便",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「キレ」草寫存疑"
+                }
+              ]
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "不利淋症ノ類ハ尺部又テ浮滑ヲアラハスモノシソノ内湿毒ハバラクトシタ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「又テ」候選"
+                }
+              ]
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "ル其クワモノナリ腎労小腹挺急者ハ尺部數ナルモノナリ細ナレハ細ニシテ數ナ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「其クワ」及「挺」待查"
+                }
+              ]
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "ルモノシ常伴ノ下利ハ関尺ニ緊ヲ見スモノシ寒漠𪜈ニシカルモノ腹痛",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「常伴」「寒漠」候選"
+                }
+              ]
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "ナキ又ハ尚サラナリシカレ𪜈痢ハツ子キ下利猪苓ノ類ハ洪大ヲナスモノ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「ツ子キ」待查"
+                }
+              ]
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "ナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "傷寒雜病ニテモ動悸ハゲシキモノハ脉打キレス者ナリ炙甘艸ナトヲ用テ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「打」待查"
+                }
+              ]
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "動悸結代ヲ劇ニ治スルニ不及ナリ随症ソレ〳〵ノ方ヲ用レハ動悸モ結代モ治",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "kana-body",
+              "text": "ルモノナリ炙甘艸ヲソノ処ヘ用レハ動悸モ結代モ治ルモノナレ𪜈ソレタケ本証ハシリ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "最末兩字近「シリ」"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "左面先談濕毒與脉勢，再轉傷寒、雜病、動悸。留底本段落及連寫片假名。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 15,
+      "volume": 1,
+      "image_sha256": "33be2f169c3f1b84f41599a82af090323205d6715240edf70d6eb4a3f248b336",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p15",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "此ナリ是力シ悸動ナクシテ打キレヌルモノハ一ノセアル証トシルヘシ動悸アリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "而脈ノ打キレヌルモノハ不足裏ナリ",
+              "marks": [
+                {
+                  "after": 16,
+                  "kind": "small-note",
+                  "form": "又素日心気ト云多ク結代ヌルアリヲソルニタラス",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 16,
+                  "kind": "small-note",
+                  "form": "ソレ〳〵ノ本証ヲ治スレハ自治スルモノナリ",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "末二附行可辨形大致如此，連字待核。"
+                }
+              ]
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "右寸ノミ朝ニパク〳〵ト浮散シテ浮虚ト云ヨフナル脈シアラハシテオルモノハ平",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "生爪ヲヒキヤスキ人トシルヘシ是脈アル人ニ辱爪寒ニ感セラレ易カルヘシト問ニ果",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "ヲ多クハタカハヌモノナリ此ヲノ人爪ヲヒキタルニハ圭友ノ",
+              "marks": [
+                {
+                  "after": 27,
+                  "kind": "small-note",
+                  "form": "如黄耆附子ヲ用シカレ共",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "末用藥名及語尾疑，候續。"
+                }
+              ]
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "正シキ方ニ非ルナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "右寸ヒヨくシテホソク細意アラズ数アリテ微濇而数ヲカヌルモノハ脈ア",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "リ此脈アルモノハ心神ヲ勞シメル人ナリ甚シキハ遲ヲナスモノハヨクナレルモノハ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "今ノ痢証ニキミ気欝シヨルモノ今此ノ脈ハ真ニ心ヲ勞シタル思慮ノタキタル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "脈ナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "尺中ニ遲微ナドヲ見ハスハ腎臟痿躄ノ表ニアル又尺中ニ滑ヲ見ハスハ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "kana-body",
+              "text": "痳癃小便閉畜血或水腫ノ未発時ニアルモノナリ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "欄首二字形近痳癃。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "透墨很淡，正文依較濃正向墨讀取。右第二欄末另有兩細行，保留可辨部分。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "濡脈ハ有力シテ力ナキモノヲ云ナリ浮虚又濡ナト云ハ无力モノヲ云中爪ナトニ浮",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "虚而濡ナルモノ多クアルモノナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "寸部ハ頭項肩胛病ヲ候ナリ關部ハ胸腹間ノ病ヲ候フ尺部ハ腰ヲ候",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "左尺ハ足ヲ候フナリ左尺ハ膀胱大腸ヲ候ナリ右尺ハ腎小腸ヲ候フ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "浮洪芤革沈細小伏伏又閣",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "small-note",
+                  "form": "細也",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 2,
+                  "kind": "small-note",
+                  "form": "突大陽弦堅持",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "small-note",
+                  "form": "日也",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "small-note",
+                  "form": "細也",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "kind": "small-note",
+                  "form": "沈微細",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 11,
+                  "kind": "small-note",
+                  "form": "日也",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "脈名欄小字與括弧位置密，「閣」候。"
+                }
+              ]
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "遲結代緩濇数急疾緊促緩動",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "small-note",
+                  "form": "細也",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "small-note",
+                  "form": "虚細微且遲ノ変",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "small-note",
+                  "form": "細也",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 9,
+                  "kind": "small-note",
+                  "form": "弦",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "kind": "small-note",
+                  "form": "目也",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "多列小字的個別形近字未定。"
+                }
+              ]
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "寒ニ屬スル者滑弦緊状ノ変是ナリ虚ニ屬スル者微濡緩弦結ノ変是",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "緩ハ虚実ノ間ニテ病脈ノ内ノヨシトスル脈緩ニ二岐アリ平脈ノ緩ト病",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "手ノ緩トナリ凡テ諸病ニ緩アルハ外一重ク治スルモノナリ緩ハ緊ヨリハフト",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "シ有リ雖シテ弦ヲナス如キモノナリ伏ハ沈ノ甚シキモノ心ヲトメテトク",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "トミ手ハミヘニクキモノコレ病ニトケラレタル脈ノ變而ナキ有ル脈ナリ此",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "kana-body",
+              "text": "脈ヲアラハスモノハ療治ノ手際然ナリ茲ヨリ此処ヲウレハ速カニ効ヲ得",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "末兩行草字密。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "兩組脈名以較大主字、附小字交錯並書。按可辨列保存，淡墨附字留疑。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 16,
+      "volume": 1,
+      "image_sha256": "a681bf1da5898ac1d2bbb2fec9158ca4dc7aeed1e466a08c6e588699a0a2f2bc",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p16",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "者ナリ景岳全書ニ脈ヲ解メ一時隱閉不見再トアリコレナリ沈ハ骨ニ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "ツイテアリテ推セハアリ〳〵トアルモノナリ伏ハ著有无キカ如キモノ先",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "總脈ヲ推タナリ悸気ナドニ多クアルモノ大便閉ハ多クハ浮数洪数",
+              "marks": [
+                {
+                  "after": 18,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "ノ変ヲ見ムテ高ナルモノナリ傷寒初ハ浮沈緩緊トシ紫緩ヲ緩トシテ",
+              "marks": [
+                {
+                  "after": 13,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "アル今病人ニテ診スルニ第一緊数ヲアラハシテヨク〳〵見レハ脈モアル故太陽傷",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "寒ノ初発ハ浮ヲ兼ヌルモノト心得テヨシ太陽中風ハ浮ヲオモシテ候ヲ帯ルモノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "傷寒ノ脈ト異ス一婦人四月余月水不下一医見テ曰痰血トナシテ薬ヲ",
+              "marks": [
+                {
+                  "after": 7,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "与フレ共血ヲミズ来テ治ヲ先生ニ請シ患処ヲ症心得テ結鬱ス先生コレ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "ヲ診スルニ脈洪滑ナリ先生曰不経已ニ四月ナレ共寸口ハ浮レ足部ハ緊力",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "沈ナル也是内血元モアルユヘシシカルニ今脈力ノ如シコレ必妊娠ナラン今小腹ニ胎",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "不保ノ手段後ツイテ胎之具アラハルヘシト云ツメリ動ハ数ニシテ命状ノ□ニキヲ云",
+              "marks": [
+                {
+                  "after": 23,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": 32,
+                  "reason": "原圖缺損或草體筆畫未定"
+                }
+              ]
+            },
+            {
+              "id": "R12",
+              "kind": "kana-body",
+              "text": "関之モ同上ノミニアルニ非ス凡酒客之平脈ハ力ヲ見サルモノ大食欲ヲナス者故滑",
+              "marks": [
+                {
+                  "after": 13,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "R07–R11 連語多依較實墨辨。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "正文有三處段首墨圈。婦人四月餘月水不下，自 R07–R11 記診問與子宮病候的不同辨說。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "ナルモアルナリ尤ツ洪滑ナルモノナリ中年以上ノ人ハ必脈ナキテ困シ手",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "モノナリ凡脈ミルニハ病人ヲ正坐せシメテ見ルニシカハナシ臥メオル時見ルニ脈ハ",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 37,
+                  "kind": "small-note",
+                  "form": "右脈□病人ノカタヲ□",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "書眉蟲損，附行中段缺損。"
+                }
+              ]
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "タカフモノ又病人左脈ヲ右ノ方ヨリ診右ノ脈ヲ左ヨリ見レハタカフモノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "ナリ故ニ左右ヘ廻リテ手ヲヲナラヌヤウニシテ候ヘシ病人ノ側臥シテオ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "ル時ハ脈大ニタカフモノナリ仰臥サセテ手足モコツタリト伸シテオキテ医",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "ヲ左右ヘマワリテ診スヘシ遠行シタル人ノ脈ハ搏撃スルモノナリ温泉",
+              "marks": [
+                {
+                  "after": 12,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 29,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "ニ浴治シタル人脈ハ七日モ十日モ洪数ノ脈ヲアラハスモノナリコレヲ洪数アラ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "ハスルハ温泉相応シタル脈ナリ他脈ヲアラハスモノハ温泉ニ中ラレタルモノトシル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "ヘシ男子ノ脈老年ニ至テハ多ク洪大トナル婦人ノ脈ハ多ク沈細トナルモノナ",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "リシカレ共変ニ至リテハ一定セズナリ緊ノ脈ハ表証ト諸疼痛ト然上ニアル",
+              "marks": [
+                {
+                  "after": 17,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "ナリ其内飲ニハ二三年モ経テ久ク歷タルモノニアラサレハ緊ハアラハサズモノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "kana-body",
+              "text": "ガハ翻胃吐水ノ変ニモアルナリ又其痰半夏勻也十棗控涎丹ノ変ニモ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "末欄方書名留原讀，首尾未定。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "書眉附行首墨較濃，夾蟲蝕缺損，另標。弱墨映出反面文字處未重複錄。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 17,
+      "volume": 1,
+      "image_sha256": "5395ebb0c5847fd35fc1db416d4da0e056d5c755f4abb1d5a577f6e7452c83e9",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p17",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "アルナリ右イツレモ皆沈ニシテ遲緊ナルモノナリ其内数又遲緊者多シ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "胸腹ニ動気アル人ノ脈ハ水ノ皆中ニアタリテ力ノ如クなる勢ナキモノナリ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 33,
+                  "kind": "small-note",
+                  "form": "小瘡内攻シ腫ナシテ脈沈微者ハシテクル脈モナキモノナリ",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "今名ツケテ消滅ト云水腫ノ脈ハ沈微ヲ主トス浮大者ハアル小瘡ナト",
+              "marks": [
+                {
+                  "after": 9,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "内攻腫気ハ浮大ヲ主トス沈微ノ者ハアル水腫ト相反ス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "痙ナトアリテ紫ヲアラハスハツ子ノ人各傷寒亡陽ノ証ナトアリテ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "発汗ヲ太陽証差ルニ至テモ下地紫アルヲシヤリ紫アルモノナリ誤リ診ヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "太陽ノ証不分少学リニ発汗ナルヲナサレヲソ外証ヲ考察テ治ヲ施スベシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "結代ノ二脈治法ニ別ナシ心気ヲ勞メ脈結代ヲ見ハスモノハ危シ半ハ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "死アリ半ハ生アリト知ヘシ軽シスルコトナカレ外証ヲ究メ長計ナキモノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "心気ヲ勞メ脈結代ナルモノハ脈後又モ他ニ格別ノ証ナクハ〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 26,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "ニテオレテヨシナリ是レニテ治スルコトアリ傷寒ノ中ナトニハ脈結代スル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "kana-body",
+              "text": "モノハ二日許是其中ヲ用レハ脈後スルコトアリ共時ソレ〳〵の本証ヲ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "文末接左面。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "第一圈旁書眉小字著於上一方，見小瘡內攻等語。行間淡墨多透自後面。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "治スルナリシカレ共結代ヲ打ヌテヽオキテ其随証ヲ方ヲ用テオク時",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "ハ脈モ大抵復スルモノ結代脈トテ一概ニムツカシキ証ニアラス長病ナトニテ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "結代スルハイヨ〳〵慎ヘシ右ノ外アリムツカシキ者ニアラスヌ又平生ニ脈ノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "打キレスル者アリ甚タシ中暑ノ脈ハ傷寒時疫ナトヽ異ニシテ脈微弱ナル",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "モノナリ多クハ心下痛ヲ兼ルモノナリ十人ニ九人迄ハ微弱ナルモノ共",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "内タ〳〵数或ハ緩或ハ浮ヲアラハスモアルナリ微弱ニシテ数ヲ帯ルモノ中",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "暑ノ微弱ヲ見ハスコトヲミラスルハ多少ヲミテモ格別ノコトニアラス単臥ナラン",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "ナト見テ微弱ノ中暑ノ本脈ニ意カツカヌモノ此別不可ナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "温勞脈ハ有力アトナキモノナリ外ヘ外ニハ労状ヲ具ルト雖脈ニ思外濡",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "或微細数ナトノ気味ナリシテ証ヨリ不都合ニ脈ヨク数ニシテアトナリ腹ニ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "毒候アルモノハ温勞ト定メテ治ヲ施セハ治スルナリコノ証ニ外ニ少シニテモ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "kana-body",
+              "text": "痧ノ如キモノニテモ発スル気ニアルモノハ〔略錄〕発シテ見ル可ナリ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "小字「温勞／濕勞」與末首「痧」待核。"
+                }
+              ],
+              "restricted": {
+                "offset": 19,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            }
+          ],
+          "observations": [
+            "沿前面轉論結代，續中暑、溫勞。淡墨與草寫交疊的數處以疑讀保留。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 18,
+      "volume": 1,
+      "image_sha256": "b45edb30008848388a0a77c07066e068f027f25e135add8da341e77036cae3b9",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p18",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "若毒内ヘ深キヤウナルモノニハヤハリ解毒ノ佳シタトヘ温勞ニテモ久",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "シクナリテ正気ナカ脱シ未云ハ〔略錄〕ナクハヤハリ随証方ヲ",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 14,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "用テ可シ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "中湿ノ脈ハ遲ニシテフトクトシクトシテ緩ナルモノナリ沈ヤ遲大氏足リ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "ナリ全医ニ沈而緩トアルモノヨリ多ク此脈ナルモノナリ何トナク身",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "体重ク小便不利ナリ大便ハ下利スルモ或ハ快ク通スルナトモアル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "ナリ〔略錄〕脈数トナルモノナリ",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "中暑ノ脈ハ弱ナレ共中湿ノ脈ヨリハ進ムキミアルモノナリ小便又利ハ中湿",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "ヨリモ目的ニナルモノナリ中湿者大便ヲオモニ日当ニスル通シニ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "スキ処ニ及テ下利スルト平快ク通スルト中ノ気味ナリ中暑ハ必有背サワ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "ツクト痩スルモノ患寒ハアルモノ力サキモアルナリ小便ハイツニテモ不",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "kana-body",
+              "text": "利也若小便不利スルコトナケレハ中暑ト云シヌホトノコトナリ小便閉",
+              "marks": [
+                {
+                  "after": 28,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "第二欄與後四欄多異體草寫。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "中濕、中暑及小便病候並列，後續仍為《脉候編》。下方淡墨反透。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "ハ尺脈滑数ナル甚シキモノハ閉ニ及フナリ大便閉ハ又脈洪数トナルモノナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "洪滑ナルモノ多クアリ下剤ヲ用テ后",
+              "marks": [
+                {
+                  "after": 10,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "脈洪大滑数ノ変ヲ見スモノハ逆候ナリ脈小ハ細微ノ内ヘコモル細ナトヽ",
+              "marks": [
+                {
+                  "after": 17,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "云時ニハ一筒ノ脈トナルナリ脈来長去短者凶ナリ来ルテ短ク去ルテ長者",
+              "marks": [
+                {
+                  "after": 13,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "ハ吉ナリ来モ長去ルモ長者ハ大吉去ルテ短者ハ必津液ノ者ニアルナリ霍",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "乱傷食ノ変吐利セヌサキニハ沈微ハイムナリ吐利シテ后沈微ナルハ常ナ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "リソコニハ〔略錄〕乾霍乱ニテモ脈伏ハ忌ナリ未タ伏セヌ時",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 5,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "ハエトリアルナリ又吐利ノ后脈洪大ヲ見ニハ何リ他ニ病アルナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "癲癇ノ脈ハ和緩ナルモノナリ疰病ノ脈多クハ沈遲ナルモノナリ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 13,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "脈伏ノ絶ナルカ如キモアルモノナリ疰病ニハ大変ナキモノナリ湿毒〔略錄〕",
+              "marks": [
+                {
+                  "after": 28,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 30,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "ヲ用ル時ノ場ハ脈微細ナルモノ凡脈ハ□入テアル時ノ者ハ本色ノ脈ナリ故ニ",
+              "marks": [
+                {
+                  "after": 14,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": 17,
+                  "reason": "原圖缺損或草體筆畫未定"
+                }
+              ]
+            },
+            {
+              "id": "L12",
+              "kind": "kana-body",
+              "text": "大病人或ハ労証ナトノ脈ハ共時ヲ窺テ診スルハヨキモノナリ凡脈絶ナルモノ",
+              "marks": [
+                {
+                  "after": 27,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "第十一欄「□」與第十欄罕見病名待核。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "並列脈名、吐利、癲癇及疰病等病候。涉及風險的具體方藥操作在原欄標出節略。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 19,
+      "volume": 1,
+      "image_sha256": "82770bef2e489a7a10d381875f8ae93054573e0780bd1827742982e7f3dd528d",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p19",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "左ノ脈絶又モ右ニシタ脈アルモノハ生候左ニ脈アリテモ右脈絶ナルモ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "ノハ必死也又左少シク脈アリテモ右ノ脈微細等或アシキ脈ヲ見ハスハ忌",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "候ナリ凡脈絶ナルモノ皆寸口ヨリハシマルモノナリソレヨリ後々ト関",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "ヤ尺ヘ及ンテ絶スルモノ也",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "colophon",
+              "text": "醫家七要六診尾",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "六形近異體，末字「尾」可辨。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "右側四欄為正文，左緣一欄為題尾。中間另有前幅反向透墨，未重錄。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "blank",
+          "lines": [],
+          "observations": [
+            "後襯無正向文字，保留蟲損位相。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 20,
+      "volume": 1,
+      "image_sha256": "d266f6977d29773a515f09197f02138fa1c98852c46a0b8f43d6875ca69095ed",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000449/canvas/p20",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "back-cover",
+          "lines": [],
+          "observations": [
+            "深色封底，紙面磨損及線裝可辨，無蓋印或題字。"
+          ]
+        }
+      ],
+      "limitations": []
+    }
+  ],
+  "iiif": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000449/manifest.json"
+}
